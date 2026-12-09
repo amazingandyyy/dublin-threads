@@ -9525,5 +9525,17 @@
     "agendaPacket": "https://d3n9y02raazwpg.cloudfront.net/dublin/c6c6173e-b441-11f0-8df7-005056a89546-9a8fc4a4-f6c3-46a2-a694-06a39833ee7d-1796336106.pdf",
     "orgId": "HeritageandCulturalArtsCommission",
     "type": "meeting"
+  },
+  {
+    "organizor": "",
+    "cancelled": false,
+    "name": "Name, Economic Development Committee",
+    "date": null,
+    "timestamp": 0,
+    "agenda": "https://dublin.granicus.com/AgendaViewer.php?view_id=1&event_id=839",
+    "video": "",
+    "agendaPacket": "",
+    "orgId": "",
+    "type": "meeting"
   }
 ]
