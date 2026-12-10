@@ -9503,18 +9503,6 @@
     "type": "meeting"
   },
   {
-    "organizor": "Youth Advisory Committee",
-    "cancelled": false,
-    "name": "Name, Youth Advisory Committee",
-    "date": null,
-    "timestamp": 0,
-    "agenda": "https://dublin.granicus.com/AgendaViewer.php?view_id=1&event_id=869",
-    "video": "",
-    "agendaPacket": "https://d3n9y02raazwpg.cloudfront.net/dublin/0d1c644f-f25c-11f0-bb28-005056a89546-85b84752-2d4f-4df5-8a4d-4893653bd283-1796407188.pdf",
-    "orgId": "YouthAdvisoryCommittee",
-    "type": "meeting"
-  },
-  {
     "organizor": "Heritage and Cultural Arts Commission",
     "cancelled": false,
     "name": "Name, Heritage and Cultural Arts Commission",
