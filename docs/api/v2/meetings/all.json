@@ -9527,17 +9527,5 @@
     "agendaPacket": "",
     "orgId": "YouthAdvisoryCommittee",
     "type": "meeting"
-  },
-  {
-    "organizor": "",
-    "cancelled": true,
-    "name": "Name, Economic Development Committee Cancellation Notice",
-    "date": null,
-    "timestamp": 0,
-    "agenda": "https://dublin.granicus.com/AgendaViewer.php?view_id=1&event_id=839",
-    "video": "",
-    "agendaPacket": "",
-    "orgId": "",
-    "type": "meeting"
   }
 ]
